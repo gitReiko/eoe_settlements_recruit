@@ -1,0 +1,41 @@
+<Module>
+	<Name value="Settlements Recruits - EoE"/>
+	<Id value="SettlementsRecruitsEoE"/>
+	<Version value="v0.1.0"/>
+	<DefaultModule value="false"/>
+	<ModuleCategory value="Singleplayer"/>
+	<Official value="false"/>
+	<DependedModules>
+		<DependedModule Id="Native" DependentVersion="v1.4.8"/>
+		<DependedModule Id="SandBoxCore" DependentVersion="v1.4.8"/>
+		<DependedModule Id="Sandbox" DependentVersion="v1.4.8"/>
+		<DependedModule Id="StoryMode" DependentVersion="v1.4.8"/>
+	</DependedModules>
+
+    <SubModules>
+        <SubModule>
+            <Name value="SettlementsRecruits"/>
+            <DLLName value="SettlementsRecruits.dll"/>
+            <SubModuleClassType value="SettlementsRecruits.SubModule"/>
+            <Tags>
+                <Tag key="DedicatedServerType" value="none" />
+                <Tag key="IsNoRenderModeElement" value="false" />
+            </Tags>
+        </SubModule>
+    </SubModules>
+
+	<Xmls>
+          
+		<XmlNode>
+			<XmlName id="SettlementRecruits" path="settlement_recruits" />
+			<IncludedGameTypes>
+				<GameType value="Campaign" />
+				<GameType value="CampaignStoryMode" />
+                <GameType value = "CustomGame"/>
+                <GameType value = "EditorGame"/>                
+			</IncludedGameTypes>
+		</XmlNode>
+
+	</Xmls>
+</Module>
+

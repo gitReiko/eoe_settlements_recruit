@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<SettlementRecruits>
+
+	<SettlementRecruit id="recruit_1" settlement="town_B4" troop="embers_of_flame_tier_1" spawn_chance="70" />
+
+
+
+	
+
+</SettlementRecruits>
