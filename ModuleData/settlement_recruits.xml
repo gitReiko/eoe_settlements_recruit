@@ -1,10 +1,156 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <SettlementRecruits>
 
-	<SettlementRecruit id="recruit_1" settlement="town_B4" troop="embers_of_flame_tier_1" spawn_chance="70" />
+	<!-- black guard, do we have settlement for them?  -->
+
+	<SettlementRecruit id="genoese_crossbowman_1" settlement="town_genoa" troop="hidden_hand_tier_1" spawn_chance="40" />
+	<SettlementRecruit id="genoese_crossbowman_2" settlement="town_genoa_savona" troop="hidden_hand_tier_1" spawn_chance="20" />
+	<SettlementRecruit id="genoese_crossbowman_3" settlement="town_genoa_piacenza" troop="hidden_hand_tier_1" spawn_chance="20" />
+	<SettlementRecruit id="genoese_crossbowman_4" settlement="town_genoa_laspezia" troop="hidden_hand_tier_1" spawn_chance="20" />
+	<SettlementRecruit id="genoese_crossbowman_5" settlement="town_genoa_monaco" troop="hidden_hand_tier_1" spawn_chance="10" />
+
+	<SettlementRecruit id="papal_troop_1" settlement="town_V6" troop="papal_spearman" spawn_chance="30" />
+	<SettlementRecruit id="papal_troop_2" settlement="town_v6_viterbo" troop="papal_spearman" spawn_chance="20" />
+	<SettlementRecruit id="papal_troop_3" settlement="town_v6_orbetello" troop="papal_spearman" spawn_chance="20" />
+	<SettlementRecruit id="papal_troop_4" settlement="town_v6_perugia" troop="papal_spearman" spawn_chance="20" />
+	<SettlementRecruit id="papal_troop_5" settlement="town_v6_tarracina" troop="papal_spearman" spawn_chance="20" />
+	<SettlementRecruit id="papal_troop_6" settlement="town_ancona" troop="papal_spearman" spawn_chance="30" />
+	<SettlementRecruit id="papal_troop_7" settlement="town_ancona_ascoli" troop="papal_spearman" spawn_chance="20" />
+	<SettlementRecruit id="papal_troop_8" settlement="town_ancona_rimini" troop="papal_spearman" spawn_chance="20" />
+	<SettlementRecruit id="papal_troop_9" settlement="town_ancona_spoleto" troop="papal_spearman" spawn_chance="20" />
+	<SettlementRecruit id="papal_troop_10" settlement="town_ancona_ravenna" troop="papal_spearman" spawn_chance="20" />
+
+	<SettlementRecruit id="cuman_regular_1" settlement="town_oleshky" troop="cuman_nomad" spawn_chance="50" />
+	<SettlementRecruit id="cuman_regular_2" settlement="town_oleshky_kutsurub" troop="cuman_nomad" spawn_chance="50" />
+	<SettlementRecruit id="cuman_regular_3" settlement="town_oleshky_bashtanka" troop="cuman_nomad" spawn_chance="50" />
+	<SettlementRecruit id="cuman_regular_4" settlement="town_oleshky_orqapu" troop="cuman_nomad" spawn_chance="50" />
+	<SettlementRecruit id="cuman_regular_5" settlement="town_sharukan" troop="cuman_nomad" spawn_chance="50" />
+	<SettlementRecruit id="cuman_regular_6" settlement="town_sharukan_zmyiv" troop="cuman_nomad" spawn_chance="50" />
+	<SettlementRecruit id="cuman_regular_7" settlement="town_sharukan_sarada" troop="cuman_nomad" spawn_chance="50" />
+	<SettlementRecruit id="cuman_regular_8" settlement="town_khotomyshl" troop="cuman_nomad" spawn_chance="50" />
+	<SettlementRecruit id="cuman_regular_9" settlement="town_khotomyshl_nytsakha" troop="cuman_nomad" spawn_chance="50" />
+	<SettlementRecruit id="cuman_regular_10" settlement="town_khotomyshl_hlinske" troop="cuman_nomad" spawn_chance="50" />
+	<SettlementRecruit id="cuman_regular_11" settlement="town_khotomyshl_muzhech" troop="cuman_nomad" spawn_chance="50" />
+	<SettlementRecruit id="cuman_regular_12" settlement="town_yelets" troop="cuman_nomad" spawn_chance="30" />
+	<SettlementRecruit id="cuman_regular_13" settlement="town_yelets_oskol" troop="cuman_nomad" spawn_chance="30" />
+	<SettlementRecruit id="cuman_regular_14" settlement="town_yelets_voronezh" troop="cuman_nomad" spawn_chance="30" />
+	<SettlementRecruit id="cuman_regular_15" settlement="town_yelets_lipetsk" troop="cuman_nomad" spawn_chance="30" />
+	<SettlementRecruit id="cuman_regular_16" settlement="town_tmutarakan" troop="cuman_nomad" spawn_chance="50" />
+	<SettlementRecruit id="cuman_regular_17" settlement="town_tmutarakan_bata" troop="cuman_nomad" spawn_chance="50" />
+	<SettlementRecruit id="cuman_regular_18" settlement="town_tmutarakan_dzhubga" troop="cuman_nomad" spawn_chance="50" />
+	<SettlementRecruit id="cuman_regular_19" settlement="town_tmutarakan_lacopa" troop="cuman_nomad" spawn_chance="50" />
+	<SettlementRecruit id="cuman_regular_20" settlement="town_azak" troop="cuman_nomad" spawn_chance="50" />
+	<SettlementRecruit id="cuman_regular_21" settlement="town_azak_sosyk" troop="cuman_nomad" spawn_chance="50" />
+	<SettlementRecruit id="cuman_regular_22" settlement="town_azak_eisk" troop="cuman_nomad" spawn_chance="50" />
+	<SettlementRecruit id="cuman_regular_23" settlement="town_azak_susat" troop="cuman_nomad" spawn_chance="50" />
+	<SettlementRecruit id="cuman_regular_24" settlement="town_saksyn" troop="cuman_nomad" spawn_chance="50" />
+	<SettlementRecruit id="cuman_regular_25" settlement="town_saksyn_sarayjuk" troop="cuman_nomad" spawn_chance="50" />
+	<SettlementRecruit id="cuman_regular_26" settlement="town_saksyn_saray" troop="cuman_nomad" spawn_chance="50" />
+
+	<SettlementRecruit id="cuman_noble_1" settlement="castle_khadjibey_bugove" troop="skolderbrotva_tier_1" spawn_chance="50" />
+	<SettlementRecruit id="cuman_noble_2" settlement="castle_khadjibey_revova" troop="skolderbrotva_tier_1" spawn_chance="50" />
+	<SettlementRecruit id="cuman_noble_3" settlement="castle_dohan_ingulets" troop="skolderbrotva_tier_1" spawn_chance="50" />
+	<SettlementRecruit id="cuman_noble_4" settlement="castle_leanum_serohozy" troop="skolderbrotva_tier_1" spawn_chance="50" />
+	<SettlementRecruit id="cuman_noble_5" settlement="castle_leanum_kizal" troop="skolderbrotva_tier_1" spawn_chance="50" />
+	<SettlementRecruit id="cuman_noble_6" settlement="castle_protolcha_saksagan" troop="skolderbrotva_tier_1" spawn_chance="50" />
+	<SettlementRecruit id="cuman_noble_7" settlement="castle_peresichen_terny" troop="skolderbrotva_tier_1" spawn_chance="50" />
+	<SettlementRecruit id="cuman_noble_8" settlement="castle_ltava_kyshenki" troop="skolderbrotva_tier_1" spawn_chance="50" />
+	<SettlementRecruit id="cuman_noble_9" settlement="town_saksyn_saray_berke" troop="skolderbrotva_tier_1" spawn_chance="50" />
 
 
+	<SettlementRecruit id="pecheneg_1" settlement="town_mauricastro" troop="karakhuzaits_tier_1" spawn_chance="15" />
+	<SettlementRecruit id="pecheneg_2" settlement="town_mauricastro_causeni" troop="karakhuzaits_tier_1" spawn_chance="15" />
+	<SettlementRecruit id="pecheneg_3" settlement="town_mauricastro_orhei" troop="karakhuzaits_tier_1" spawn_chance="15" />
+	<SettlementRecruit id="pecheneg_4" settlement="town_balti" troop="karakhuzaits_tier_1" spawn_chance="15" />
+	<SettlementRecruit id="pecheneg_5" settlement="town_balti_soroca" troop="karakhuzaits_tier_1" spawn_chance="15" />
+	<SettlementRecruit id="pecheneg_6" settlement="castle_terebovila_lomachyntsi" troop="karakhuzaits_tier_1" spawn_chance="15" />
+	<SettlementRecruit id="pecheneg_7" settlement="town_bacau" troop="karakhuzaits_tier_1" spawn_chance="15" />
+	<SettlementRecruit id="pecheneg_8" settlement="town_bacau_suceava" troop="karakhuzaits_tier_1" spawn_chance="15" />
+	<SettlementRecruit id="pecheneg_9" settlement="town_bacau_husi" troop="karakhuzaits_tier_1" spawn_chance="15" />
+	<SettlementRecruit id="pecheneg_10" settlement="town_bacau_barlad" troop="karakhuzaits_tier_1" spawn_chance="15" />
+	<SettlementRecruit id="pecheneg_11" settlement="town_kellia" troop="karakhuzaits_tier_1" spawn_chance="15" />
+	<SettlementRecruit id="pecheneg_12" settlement="town_kellia_oblucita" troop="karakhuzaits_tier_1" spawn_chance="15" />
+	<SettlementRecruit id="pecheneg_13" settlement="town_kellia_palada" troop="karakhuzaits_tier_1" spawn_chance="15" />
+	<SettlementRecruit id="pecheneg_14" settlement="town_giurgiu" troop="karakhuzaits_tier_1" spawn_chance="15" />
+	<SettlementRecruit id="pecheneg_15" settlement="town_giurgiu_colentina" troop="karakhuzaits_tier_1" spawn_chance="15" />
+	<SettlementRecruit id="pecheneg_16" settlement="town_giurgiu_turnu" troop="karakhuzaits_tier_1" spawn_chance="15" />
+	<SettlementRecruit id="pecheneg_17" settlement="town_pitesti" troop="karakhuzaits_tier_1" spawn_chance="15" />
+	<SettlementRecruit id="pecheneg_18" settlement="town_pitesti_corabla" troop="karakhuzaits_tier_1" spawn_chance="15" />
+	<SettlementRecruit id="pecheneg_19" settlement="town_pitesti_craiova" troop="karakhuzaits_tier_1" spawn_chance="15" />
 
+	<SettlementRecruit id="pisan_troop_1" settlement="town_ES4" troop="pisan_sailor" spawn_chance="40" />
+	<SettlementRecruit id="pisan_troop_2" settlement="town_pisa_florence" troop="pisan_sailor" spawn_chance="30" />
+	<SettlementRecruit id="pisan_troop_3" settlement="town_pisa_livorna" troop="pisan_sailor" spawn_chance="30" />
+	<SettlementRecruit id="pisan_troop_4" settlement="town_pisa_piombino" troop="pisan_sailor" spawn_chance="30" />
+	<SettlementRecruit id="pisan_troop_5" settlement="castle_aleria_mariana" troop="pisan_sailor" spawn_chance="100" />
+	<SettlementRecruit id="pisan_troop_6" settlement="town_cagliari" troop="pisan_sailor" spawn_chance="30" />
+	<SettlementRecruit id="pisan_troop_7" settlement="town_cagliari_sulcis" troop="pisan_sailor" spawn_chance="30" />
+	<SettlementRecruit id="pisan_troop_8" settlement="town_cagliari_sassari" troop="pisan_sailor" spawn_chance="30" />
+
+	<!-- murabit_swordsman -> andalusian_cavalry , but murabit upgrade broken  -->
+	<SettlementRecruit id="andalusian_cavalry_1" settlement="castle_chinchilla_albacete" troop="andalusian_cavalry" spawn_chance="30" />
+	<SettlementRecruit id="andalusian_cavalry_2" settlement="castle_chinchilla_requena" troop="andalusian_cavalry" spawn_chance="30" />
+	<SettlementRecruit id="andalusian_cavalry_3" settlement="castle_guejar_malaga" troop="andalusian_cavalry" spawn_chance="30" />
+	<SettlementRecruit id="andalusian_cavalry_4" settlement="castle_guejar_almeria" troop="andalusian_cavalry" spawn_chance="30" />
+	<SettlementRecruit id="andalusian_cavalry_5" settlement="castle_niebla_huelva" troop="andalusian_cavalry" spawn_chance="30" />
+	<SettlementRecruit id="andalusian_cavalry_6" settlement="castle_niebla_zafra" troop="andalusian_cavalry" spawn_chance="30" />
+	<SettlementRecruit id="andalusian_cavalry_7" settlement="castle_beja_t_tabarka" troop="andalusian_cavalry" spawn_chance="30" />
+	<SettlementRecruit id="andalusian_cavalry_8" settlement="castle_beja_evora" troop="andalusian_cavalry" spawn_chance="30" />
+	<SettlementRecruit id="andalusian_cavalry_9" settlement="castle_branco_coria" troop="andalusian_cavalry" spawn_chance="30" />
 	
+	<SettlementRecruit id="brabancon_troop_1" settlement="town_brussels" troop="forest_people_tier_1" spawn_chance="30" />
+	<SettlementRecruit id="brabancon_troop_2" settlement="town_brussels_namur" troop="forest_people_tier_1" spawn_chance="30" />
+	<SettlementRecruit id="brabancon_troop_3" settlement="castle_antwerp_maastricht" troop="forest_people_tier_1" spawn_chance="100" />
+
+	<SettlementRecruit id="st_james_troop_1" settlement="town_leon" troop="eleftheroi_tier_1" spawn_chance="50" />
+	<SettlementRecruit id="st_james_troop_2" settlement="town_leon_sahagun" troop="eleftheroi_tier_1" spawn_chance="50" />
+	<SettlementRecruit id="st_james_troop_3" settlement="town_leon_astorga" troop="eleftheroi_tier_1" spawn_chance="50" />
+	<SettlementRecruit id="st_james_troop_4" settlement="town_leon_burgos" troop="eleftheroi_tier_1" spawn_chance="50" />
+
+	<SettlementRecruit id="crusader_troop_1" settlement="town_jerusalem" troop="eastern_mercenary" spawn_chance="70" />
+	<SettlementRecruit id="crusader_troop_2" settlement="town_jerusalem_ascalon" troop="eastern_mercenary" spawn_chance="40" />
+	<SettlementRecruit id="crusader_troop_3" settlement="town_jerusalem_jaffa" troop="eastern_mercenary" spawn_chance="40" />
+	<SettlementRecruit id="crusader_troop_4" settlement="town_jerusalem_birosaba" troop="eastern_mercenary" spawn_chance="40" />
+	<SettlementRecruit id="crusader_troop_5" settlement="castle_caesarea_tyre" troop="eastern_mercenary" spawn_chance="100" />
+	<SettlementRecruit id="crusader_troop_6" settlement="town_antioch" troop="eastern_mercenary" spawn_chance="60" />
+	<SettlementRecruit id="crusader_troop_7" settlement="town_antioch_latakia" troop="eastern_mercenary" spawn_chance="40" />
+	<SettlementRecruit id="crusader_troop_8" settlement="town_antioch_simeon" troop="eastern_mercenary" spawn_chance="40" />
+	<SettlementRecruit id="crusader_troop_9" settlement="town_antioch_apamea" troop="eastern_mercenary" spawn_chance="40" />
+	<SettlementRecruit id="crusader_troop_10" settlement="castle_edessa_harran" troop="eastern_mercenary" spawn_chance="100" />
+	<SettlementRecruit id="crusader_troop_11" settlement="castle_edessa_mardin" troop="eastern_mercenary" spawn_chance="100" />
+
+	<SettlementRecruit id="danishmend_troop_1" settlement="town_amaseia" troop="jawwal_tier_1" spawn_chance="20" />
+	<SettlementRecruit id="danishmend_troop_2" settlement="town_amaseia_amisus" troop="jawwal_tier_1" spawn_chance="20" />
+	<SettlementRecruit id="danishmend_troop_3" settlement="town_amaseia_tokat" troop="jawwal_tier_1" spawn_chance="20" />
+	<SettlementRecruit id="danishmend_troop_4" settlement="castle_hevuk_cytora" troop="jawwal_tier_1" spawn_chance="100" />
+	<SettlementRecruit id="danishmend_troop_5" settlement="town_erzincan" troop="jawwal_tier_1" spawn_chance="20" />
+	<SettlementRecruit id="danishmend_troop_6" settlement="town_erzincan_coloneia" troop="jawwal_tier_1" spawn_chance="20" />
+
+	<SettlementRecruit id="assasin_troop_1" settlement="castle_rey_qazvin" troop="beni_zilal_tier_1" spawn_chance="50" />
+	<SettlementRecruit id="assasin_troop_2" settlement="town_aleppo_numan" troop="beni_zilal_tier_1" spawn_chance="50" />
+
+	<SettlementRecruit id="st_michael_troop_1" settlement="town_coimbra_figueira" troop="legion_of_the_betrayed_tier_1" spawn_chance="100" />
+
+
+	<SettlementRecruit id="st_michael_troop_1" settlement="castle_garz_wolgast" troop="embers_of_flame_tier_1" spawn_chance="100" />
+
+	<SettlementRecruit id="kylfingar_troop_1" settlement="town_kaibolovo" troop="kylfingar_tier_1" spawn_chance="40" />
+	<SettlementRecruit id="kylfingar_troop_2" settlement="town_kaibolovo_sabsk" troop="kylfingar_tier_1" spawn_chance="40" />
+
+	<SettlementRecruit id="routier_troop_1" settlement="castle_antwerp_ghent" troop="wolfskins_tier_1" spawn_chance="100" />
+
+	<SettlementRecruit id="sudanese_troop_1" settlement="town_luxor" troop="brotherhood_of_woods_tier_1" spawn_chance="35" />
+	<SettlementRecruit id="sudanese_troop_2" settlement="town_luxor_qena" troop="brotherhood_of_woods_tier_1" spawn_chance="35" />
+	<SettlementRecruit id="sudanese_troop_3" settlement="town_luxor_safaga" troop="brotherhood_of_woods_tier_1" spawn_chance="35" />
+	<SettlementRecruit id="sudanese_troop_4" settlement="castle_labakha_hibis" troop="brotherhood_of_woods_tier_1" spawn_chance="100" />
+
+	<SettlementRecruit id="ushkuynik_troop_1" settlement="town_novgorod" troop="ushkuynik_tier_1" spawn_chance="30" />
+	<SettlementRecruit id="ushkuynik_troop_2" settlement="town_novgorod_rusa" troop="ushkuynik_tier_1" spawn_chance="30" />
+	<SettlementRecruit id="ushkuynik_troop_3" settlement="town_novgorod_gulubkovo" troop="ushkuynik_tier_1" spawn_chance="30" />
+	<SettlementRecruit id="ushkuynik_troop_4" settlement="town_novgorod_nadbele" troop="ushkuynik_tier_1" spawn_chance="30" />
+	<SettlementRecruit id="ushkuynik_troop_5" settlement="castle_ladoga_gorodok" troop="ushkuynik_tier_1" spawn_chance="100" />
+
+
+
 
 </SettlementRecruits>
