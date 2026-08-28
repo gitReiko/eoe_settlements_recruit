@@ -1,7 +1,12 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <SettlementRecruits>
 
-	<!-- black guard, do we have settlement for them?  -->
+
+	<SettlementRecruit id="black_guard_1" settlement="town_marrakech" troop="murabit_tribal_spearman" spawn_chance="30" />
+	<SettlementRecruit id="black_guard_2" settlement="town_marrakech_aghmat" troop="murabit_tribal_spearman" spawn_chance="15" />
+	<SettlementRecruit id="black_guard_3" settlement="town_marrakech_safi" troop="murabit_tribal_spearman" spawn_chance="15" />
+	<SettlementRecruit id="black_guard_4" settlement="town_marrakech_essaouira" troop="murabit_tribal_spearman" spawn_chance="15" />
+	<SettlementRecruit id="black_guard_5" settlement="town_marrakech_taroudant" troop="murabit_tribal_spearman" spawn_chance="15" />
 
 	<SettlementRecruit id="genoese_crossbowman_1" settlement="town_genoa" troop="hidden_hand_tier_1" spawn_chance="40" />
 	<SettlementRecruit id="genoese_crossbowman_2" settlement="town_genoa_savona" troop="hidden_hand_tier_1" spawn_chance="20" />
@@ -119,12 +124,12 @@
 	<SettlementRecruit id="crusader_troop_10" settlement="castle_edessa_harran" troop="eastern_mercenary" spawn_chance="100" />
 	<SettlementRecruit id="crusader_troop_11" settlement="castle_edessa_mardin" troop="eastern_mercenary" spawn_chance="100" />
 
-	<SettlementRecruit id="danishmend_troop_1" settlement="town_amaseia" troop="jawwal_tier_1" spawn_chance="20" />
-	<SettlementRecruit id="danishmend_troop_2" settlement="town_amaseia_amisus" troop="jawwal_tier_1" spawn_chance="20" />
-	<SettlementRecruit id="danishmend_troop_3" settlement="town_amaseia_tokat" troop="jawwal_tier_1" spawn_chance="20" />
+	<SettlementRecruit id="danishmend_troop_1" settlement="town_amaseia" troop="jawwal_tier_1" spawn_chance="15" />
+	<SettlementRecruit id="danishmend_troop_2" settlement="town_amaseia_amisus" troop="jawwal_tier_1" spawn_chance="15" />
+	<SettlementRecruit id="danishmend_troop_3" settlement="town_amaseia_tokat" troop="jawwal_tier_1" spawn_chance="15" />
 	<SettlementRecruit id="danishmend_troop_4" settlement="castle_hevuk_cytora" troop="jawwal_tier_1" spawn_chance="100" />
-	<SettlementRecruit id="danishmend_troop_5" settlement="town_erzincan" troop="jawwal_tier_1" spawn_chance="20" />
-	<SettlementRecruit id="danishmend_troop_6" settlement="town_erzincan_coloneia" troop="jawwal_tier_1" spawn_chance="20" />
+	<SettlementRecruit id="danishmend_troop_5" settlement="town_erzincan" troop="jawwal_tier_1" spawn_chance="15" />
+	<SettlementRecruit id="danishmend_troop_6" settlement="town_erzincan_coloneia" troop="jawwal_tier_1" spawn_chance="15" />
 
 	<SettlementRecruit id="assasin_troop_1" settlement="castle_rey_qazvin" troop="beni_zilal_tier_1" spawn_chance="50" />
 	<SettlementRecruit id="assasin_troop_2" settlement="town_aleppo_numan" troop="beni_zilal_tier_1" spawn_chance="50" />
